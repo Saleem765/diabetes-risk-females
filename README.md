@@ -1,69 +1,200 @@
-# diabetes-risk-females
-Diabetes Risk Prediction for Females
+# 🩺 Diabetes Risk Prediction for Females
 
-A Streamlit web application that predicts the risk of diabetes specifically for females using the Pima Diabetes Dataset. This project was developed during my 4th semester and combines data analysis, visualization, and machine learning to provide a personalized risk assessment.
+A machine learning web application developed using **Python** and **Streamlit** to predict the risk of diabetes in females. The application utilizes the **Pima Indians Diabetes Dataset** and applies data preprocessing, visualization, statistical analysis, and Logistic Regression to provide personalized diabetes risk predictions.
 
-🔹 Features
+---
 
-Dataset Exploration & Preview: View first rows and descriptive statistics of the dataset
-Data Visualization:
+## 📌 Overview
 
-Correlation heatmap
+This project demonstrates the complete machine learning workflow, including data preprocessing, exploratory data analysis (EDA), statistical testing, model training, evaluation, and deployment through an interactive Streamlit web application.
 
-Boxplots of key features
+Developed as an academic Data Science project, it provides users with an intuitive interface to explore the dataset, visualize trends, and receive diabetes risk predictions based on health parameters.
 
-Scatterplots to explore relationships
+---
 
-Statistical Analysis:
+## ✨ Features
 
-Confidence intervals for mean
+- 📊 Dataset Preview
+- 📈 Exploratory Data Analysis (EDA)
+- 📉 Correlation Heatmap
+- 📦 Boxplots
+- 📍 Scatter Plots
+- 📊 Descriptive Statistics
+- 📐 Confidence Interval Analysis
+- 🧪 Normality Testing
+- 🤖 Logistic Regression Model
+- 📋 Classification Report
+- 📉 Confusion Matrix
+- 📈 ROC Curve & AUC Score
+- 🩺 Personalized Diabetes Risk Prediction
 
-Normality testing for features
+---
 
-Machine Learning Model: Logistic Regression for diabetes prediction
+## 🛠 Technologies Used
 
-Model Evaluation:
+### Programming Language
 
-Confusion matrix
+- Python
 
-Classification report
+### Framework
 
-ROC curve with AUC
+- Streamlit
 
-User Input Prediction: Enter health parameters and get a personalized diabetes risk score
+### Libraries
 
-🔹 Tech Stack
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+- Scikit-learn
+- SciPy
 
-Python
+---
 
-Streamlit
+## 🤖 Machine Learning
 
-Pandas & NumPy
+- Logistic Regression
 
-Seaborn & Matplotlib
+---
 
-Plotly
+## 📊 Dataset
 
-Scikit-learn
+The project uses the **Pima Indians Diabetes Dataset**, which includes:
 
-🔹 Dataset
+- Pregnancies
+- Glucose
+- Blood Pressure
+- Skin Thickness
+- Insulin
+- BMI
+- Diabetes Pedigree Function
+- Age
+- Outcome
 
-The project uses the Pima Indians Diabetes Dataset, which includes features such as:
+---
 
-Pregnancies
+## 🚀 Getting Started
 
-Glucose
+### Prerequisites
 
-BloodPressure
+- Python 3.x
+- pip
 
-SkinThickness
+### Clone Repository
 
-Insulin
+```bash
+git clone https://github.com/tahasaleemsheikh/diabetes-risk-prediction-females.git
+```
 
-BMI
+### Install Dependencies
 
-DiabetesPedigreeFunction
+```bash
+pip install -r requirements.txt
+```
 
-Age
+or install manually:
 
-Outcome (target variable)
+```bash
+pip install streamlit pandas numpy matplotlib plotly scikit-learn scipy seaborn
+```
+
+### Run
+
+```bash
+streamlit run diabetes.py
+```
+
+---
+
+## 📂 Functional Modules
+
+### 📊 Data Analysis
+
+- Dataset Preview
+- Descriptive Statistics
+- Missing Value Handling
+
+### 📈 Visualization
+
+- Correlation Heatmap
+- Boxplots
+- Scatterplots
+
+### 📐 Statistical Analysis
+
+- Confidence Interval
+- Normality Test
+
+### 🤖 Machine Learning
+
+- Logistic Regression Training
+- Model Evaluation
+- ROC Curve
+- Confusion Matrix
+- Classification Report
+
+### 🩺 Prediction
+
+- User Input Form
+- Diabetes Risk Prediction
+
+---
+
+## 📚 Learning Outcomes
+
+This project demonstrates practical implementation of:
+
+- Data Science
+- Machine Learning
+- Exploratory Data Analysis
+- Data Visualization
+- Statistical Analysis
+- Model Evaluation
+- Streamlit Application Development
+
+---
+
+## 🔮 Future Improvements
+
+- Support Multiple Machine Learning Models
+- Hyperparameter Optimization
+- Feature Importance Analysis
+- Model Comparison Dashboard
+- Cloud Deployment
+- User Authentication
+- Prediction History
+- PDF Report Generation
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Commit your changes.
+4. Push your branch.
+5. Open a Pull Request.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+## 👨‍💻 Author
+
+**Taha Saleem Sheikh**
+
+Computer Science Student | Full Stack Web Developer
+
+- **LinkedIn:** https://www.linkedin.com/in/taha-saleem-sheikh-038b4316b/
+
+---
+
+## ⭐ Show Your Support
+
+If you found this project useful or learned something from it, consider giving the repository a **⭐ Star** on GitHub. Your support is greatly appreciated.
